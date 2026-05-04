@@ -1,0 +1,224 @@
+body{
+    margin: 0;
+    font-family: Arial;
+    background: #f0f0f0;
+    color: #1a1a1a;
+}
+.container{
+    text-align: center;
+    padding: 50px;
+}
+h1{
+    font-size: 50px;
+    color: #9d4edd;
+}
+h1 span{
+    color: #9d4edd;
+}
+.contact{
+    grid-column: 1 / 3;
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: center;
+    gap: 40px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+.contact-top{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.contact-top i{
+    font-size: 30px;
+    color: #9d4edd;
+}
+.contact h4{
+    margin: 0;
+    font-size: 18px;
+    color: #1a1a1a;
+}
+.contact p{
+    margin: 0;
+    color: #555;
+    font-size: 14px;
+}
+.form-box{
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    width: 320px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    animation: slideUp 0.8s ease forwards;
+}
+.input-box{
+    position: relative;
+    margin: 15px 0;
+    width: 280px;
+}
+.input-box i{
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9d4edd;
+}
+.input-box input,
+.input-box textarea{
+    width: 100%;
+    padding: 12px 12px 12px 35px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    background: #f5f5f5;
+    color: #1a1a1a;
+}
+textarea{
+    height: 100px;
+}
+.form-box button{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #9d4edd;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.form-box h2{
+    color: #9d4edd;
+}
+.form-box button:hover{
+    background: #7b2cbf;
+}
+.right-box{
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    width: 300px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    animation: slideUp 0.8s ease 0.3s both;
+}
+.right-box h2{
+    color: #9d4edd;
+}
+.social{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+    width: 100%;
+}
+.icon{
+    background: #e8e8e8;
+    padding: 20px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    color: #1a1a1a;
+}
+.icon i{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.instagram:hover{
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    color: white;
+}
+.facebook:hover{
+    background: #1877f2;
+    color: white;
+}
+.twitter:hover{
+    background: #1da1f2;
+    color: white;
+}
+.linkedin:hover{
+    background: #0a66c2;
+    color: white;
+}
+.icon p{
+    margin: 0;
+    color: #1a1a1a;
+}
+.main-footer {
+    background-color: black;
+    padding: 30px 40px;
+    margin-top: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px 20px;
+}
+.name-group {
+    flex: 0 0 calc((100% - 60px) / 4);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    color: blueviolet;
+}
+.name-group h3 {
+    margin: 0;
+    font-size: 16px;
+}
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+.icon-circle {
+    width: 30px;
+    height: 30px;
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: white;
+}
+.icon-circle:hover {
+    background-color: white;
+    color: #0077b6;
+    transform: translateY(-3px);
+}
+@keyframes slideUp{
+    0%{
+        opacity: 0;
+        transform: translateY(100px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.form-box{
+    animation: slideUp 0.8s ease forwards;
+}
+.right-box {
+    animation: slideUp 0.8s ease 0.3s both;
+}

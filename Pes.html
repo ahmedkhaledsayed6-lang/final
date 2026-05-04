@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pes Mobile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dark and white.css">
+    <script src="dark and white.js" defer></script>
+    <style>
+        body {
+            background-image: linear-gradient(to right, #01022d, #000);
+            min-height: 100vh;
+            margin: 0;
+        }
+        a {
+            color: white;
+            text-decoration: none;
+        }
+        .contanier {
+            background-image: linear-gradient(to right, #01022de5 30%, #00000093),
+            url(images/Pes.jpeg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            min-height: 90.5vh;
+        }
+        .contanier:hover {
+            background-image: linear-gradient(to right, #01022de5 30%, transparent),
+                url(images/Pes.jpeg);
+        }
+        .content {
+            color: white;
+            width: 50%;
+            padding: 20px 50px;
+        }
+        .content h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+        .content ul {
+            letter-spacing: 3px;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .content ul li {
+            line-height: 1.6;
+        }
+        .btn {
+            margin-top: 30px;
+            display: inline-flex;
+            align-items: center;
+            background-image: linear-gradient(144deg, #af40ff, #5b42f3 50%, #00ddeb);
+            border: 0;
+            border-radius: 8px;
+            box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+            color: #ffffff;
+            font-size: 18px;
+            justify-content: center;
+            min-width: 140px;
+            padding: 3px;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .btn span {
+            background-color: rgb(5, 6, 45);
+            padding: 16px 24px;
+            border-radius: 6px;
+            width: 100%;
+            height: 100%;
+            transition: 300ms;
+        }
+        .btn:hover span {
+            background: none;
+        }
+        .btn:active {
+            transform: scale(0.9);
+        }
+        .video-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50%;
+        }
+        .video-section video {
+            width: 90%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body class="pes-page">
+    <div class="header">
+        <img class="logo" src="images/logo.png">
+        <div class="header-link">
+            <a href="index.html">Home</a>
+            <a href="Games.html">Games</a>
+            <a href="compare.html">Compare</a>
+            <a href="News.html">News</a>
+            <a href="AboutUs.html">About Us</a>
+            <a href="Contact Us.html">Contact Us</a>
+            <button class="button" onclick="window.location.href='Sign in.html'">Sign in</button>
+            <button id="theme-switch" title="Toggle Dark Mode">
+                <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960">
+                    <path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q14 0 27.5 1t26.5 3q-41 29-65.5 75.5T444-660q0 90 63 153t153 63q55 0 101-24.5t75-65.5q2 13 3 26.5t1 27.5q0 150-105 255T480-120Z"/>
+                </svg>
+                <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960">
+                    <path d="M480-280q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480q0 83-58.5 141.5T480-280ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Z"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <div class="contanier">
+        <div class="content">
+            <h1>eFootball 2026</h1>
+            <ul>
+                <li>Step onto the pitch, control the game, and build your football legacy in eFootball 2026.</li>
+                <li>Every pass, every goal, every victory — eFootball 2026 brings the beautiful game to life.</li>
+                <li>Master your strategy, lead your dream team, and dominate the field in eFootball 2026.</li>
+                <li>Create unforgettable moments, score legendary goals, and become a champion in eFootball 2026.</li>
+                <li>From kickoff to final whistle, every match is your chance to prove greatness.</li>
+                <li>Precision, teamwork, and passion — experience football like never before in eFootball 2026.</li>
+                <li>The stadium is yours, the fans are waiting — rise, compete, and conquer in eFootball 2026.</li>
+            </ul>
+            <a class="btn" href="https://www.konami.com/efootball/ar/" target="_blank">
+                <span>Download Now</span>
+            </a>
+        </div>
+
+        <div class="video-section">
+            <video controls loop>
+                <source src="Videos/eFootball™ 2026 - LAUNCH TRAILER.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,180 @@
+/* ===== General Dark Mode ===== */
+body.darkmode {
+    background-color: #070b1d;
+    color: #ffffff;
+}
+body.darkmode .header {
+    background-color: #0d0d1a;
+}
+body.darkmode .landing-page {
+    background: #0d0d1a;
+}
+body.darkmode .trending-header {
+    color: #cc88ff;
+}
+body.darkmode .card,
+body.darkmode .game {
+    background-color: #1a1e2e;
+}
+#theme-switch {
+    height: 40px !important;
+    width: 40px !important;
+    padding: 0 !important;
+    border-radius: 50% !important;
+    background-color: rgba(255,255,255,0.2) !important;
+    border: 2px solid rgba(255,255,255,0.4) !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    cursor: pointer !important;
+    margin-left: 10px !important;
+    position: static !important;
+    transition: background-color 0.3s !important;
+}
+#theme-switch:hover {
+    background-color: rgba(255,255,255,0.35) !important;
+    transform: none !important;
+}
+#theme-switch svg {
+    fill: white;
+    width: 20px;
+    height: 20px;
+}
+#theme-switch .icon-sun { display: none; }
+#theme-switch .icon-moon { display: block; }
+body.darkmode #theme-switch .icon-moon { display: none; }
+body.darkmode #theme-switch .icon-sun { display: block; }
+
+body.darkmode .content h1 {
+    text-shadow: 0 0 20px rgba(175, 64, 255, 0.8),
+    0 0 40px rgba(91, 66, 243, 0.5);
+}
+body.darkmode .content li {
+    opacity: 0.85;
+}
+body.darkmode .video-section video {
+    box-shadow: 0 0 30px rgba(175, 64, 255, 0.4);
+    border: 1px solid rgba(175, 64, 255, 0.3);
+}
+
+body.darkmode.pubg-page .contanier {
+    background-image: linear-gradient(to right, #000000f0 20%, #00000070), url(images/pubg.jpeg);
+    filter: contrast(1.1) saturate(0.8);
+}
+body.darkmode.pubg-page .contanier:hover {
+    background-image: linear-gradient(to right, #000000e0 20%, transparent), url(images/pubg.jpeg);
+}
+
+body.darkmode.fifa-page .contanier {
+    background-image: linear-gradient(to right, #000000f0 20%, #00000070), url(images/Fifa.jpeg);
+    filter: contrast(1.1) saturate(0.8);
+}
+body.darkmode.fifa-page .contanier:hover {
+    background-image: linear-gradient(to right, #000000e0 20%, transparent), url(images/Fifa.jpeg);
+}
+
+body.darkmode.freefire-page .contanier {
+    background-image: linear-gradient(to right, #000000f0 20%, #00000070), url(images/Free\ Fire.jpeg);
+    filter: contrast(1.1) saturate(0.8);
+}
+body.darkmode.freefire-page .contanier:hover {
+    background-image: linear-gradient(to right, #000000e0 20%, transparent), url(images/Free\ Fire.jpeg);
+}
+
+body.darkmode.pes-page .contanier {
+    background-image: linear-gradient(to right, #000000f0 20%, #00000070), url(images/Pes.jpeg);
+    filter: contrast(1.1) saturate(0.8);
+}
+body.darkmode.pes-page .contanier:hover {
+    background-image: linear-gradient(to right, #000000e0 20%, transparent), url(images/Pes.jpeg);
+}
+
+/* ===== Sign in Page Dark Mode ===== */
+body.darkmode .contain {
+    background-color: #070b1d;
+    color: #ffffff;
+}
+body.darkmode .con {
+    background-color: #1a1e2e;
+}
+body.darkmode .a {
+    background-color: #0d0d1a;
+    color: #ffffff;
+}
+body.darkmode .c input {
+    background-color: #2a2e3e;
+    color: #ffffff;
+    border-color: #444;
+}
+body.darkmode .social-buttons button {
+    background-color: #1a1e2e;
+    color: #ffffff;
+    border-color: #444;
+}
+body.darkmode #sss {
+    background-color: #7b2cbf;
+}
+body.darkmode .e a,
+body.darkmode #ss {
+    color: #cc88ff;
+}
+body.darkmode .b h1,
+body.darkmode .b p {
+    color: #ffffff;
+}
+body.darkmode label {
+    color: #ffffff;
+}
+body.darkmode .d span {
+    color: #aaaaaa;
+}
+body.darkmode .e {
+    color: #aaaaaa;
+}
+body.darkmode .news-card,
+body.darkmode .featured-card,
+body.darkmode .trending-item {
+    background: #1a1e2e;
+}
+
+body.darkmode .featured-card-info h2,
+body.darkmode .news-card-info h3,
+body.darkmode .trending-info h4 {
+    color: #ffffff;
+}
+
+body.darkmode .featured-card-info p,
+body.darkmode .news-card-info p,
+body.darkmode .trending-info p {
+    color: #aaa;
+}
+
+body.darkmode .section-title {
+    color: #cc88ff;
+}
+
+body.darkmode .filter-btn {
+    background: #1a1e2e;
+    color: #cc88ff;
+}
+
+body.darkmode .filter-btn:hover,
+body.darkmode .filter-btn.active {
+    background: #580058;
+    color: white;
+}
+
+body.darkmode .card-read-more {
+    border-color: #cc88ff;
+    color: #cc88ff;
+}
+
+body.darkmode .card-read-more:hover {
+    background: #580058;
+    color: white;
+    border-color: #580058;
+}
+
+body.darkmode .trending-num {
+    color: #cc88ff;
+}

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Compare Games</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dark and white.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="dark and white.js" defer></script>
+    <style>
+        .compare-container {
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            font-size: 50px;
+            margin-bottom: 40px;
+            color: #580058;
+        }
+        .cards-compare {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .card-compare {
+            background: linear-gradient(135deg, #6a0dad 0%, #9d4edd 100%);
+            border-radius: 15px;
+            padding: 20px;
+            width: 220px;
+            border: 1px solid rgba(157, 78, 221, 0.3);
+            transition: 0.3s;
+            box-shadow: 0 4px 20px rgba(157, 78, 221, 0.3);
+        }
+        .card-compare:hover {
+            border-color: #9d4edd;
+            transform: translateY(-5px);
+        }
+        .card-compare img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 12px;
+        }
+        .card-compare h2 {
+            font-size: 16px;
+            margin-bottom: 15px;
+            color: white;
+        }
+        .card-compare table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+            text-align: left;
+        }
+        .card-compare td {
+            padding: 6px 4px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            color: white;
+        }
+        .label {
+            color: #d8b4fe;
+            width: 80px;
+            font-weight: bold;
+        }
+        .main-footer {
+            background-color: black;
+            padding: 30px 40px;
+            margin-top: auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px 20px;
+        }
+        .name-group {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+            color: blueviolet;
+        }
+        .name-group h3 {
+            margin: 0;
+            font-size: 16px;
+        }
+        .social-icons {
+            display: flex;
+            gap: 10px;
+        }
+        .icon-circle {
+            width: 30px;
+            height: 30px;
+            background-color: rgba(255, 255, 255, 0.15);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            color: white;
+        }
+        .icon-circle:hover {
+            background-color: white;
+            color: #0077b6;
+            transform: translateY(-3px);
+        }
+        @keyframes slideUp {
+            0% {
+                opacity: 0;
+                transform: translateY(60px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .card-compare:nth-child(1) { animation: slideUp 0.6s ease forwards; opacity: 0; }
+        .card-compare:nth-child(2) { animation: slideUp 0.6s ease 0.2s forwards; opacity: 0; }
+        .card-compare:nth-child(3) { animation: slideUp 0.6s ease 0.4s forwards; opacity: 0; }
+        .card-compare:nth-child(4) { animation: slideUp 0.6s ease 0.6s forwards; opacity: 0; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <img class="logo" src="images/logo.png">
+        <div class="header-link">
+            <a href="index.html">Home</a>
+            <a href="Games.html">Games</a>
+            <a href="compare.html">Compare</a>
+            <a href="News.html">News</a>
+            <a href="AboutUs.html">About Us</a>
+            <a href="Contact Us.html">Contact Us</a>
+            <button class="button" onclick="window.location.href='Sign in.html'">Sign in</button>
+            <button id="theme-switch" title="Toggle Dark Mode">
+                <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960">
+                    <path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q14 0 27.5 1t26.5 3q-41 29-65.5 75.5T444-660q0 90 63 153t153 63q55 0 101-24.5t75-65.5q2 13 3 26.5t1 27.5q0 150-105 255T480-120Z"/>
+                </svg>
+                <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960">
+                    <path d="M480-280q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480q0 83-58.5 141.5T480-280ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Z"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <div class="compare-container">
+        <h1>COMPARE <span>GAMES</span></h1>
+        <div class="cards-compare">
+            <div class="card-compare">
+                <img src="images/pubg.jpeg">
+                <h2>Pubg Mobile</h2>
+                <table>
+                    <tr><td class="label">Genre</td><td>Action RPG</td></tr>
+                    <tr><td class="label">Price</td><td>FREE</td></tr>
+                    <tr><td class="label">Rating</td><td>4.9 / 5</td></tr>
+                    <tr><td class="label">Platform</td><td>Mobile / PC</td></tr>
+                    <tr><td class="label">Developer</td><td>Tencent Games</td></tr>
+                    <tr><td class="label">Year</td><td>2018</td></tr>
+                    <tr><td class="label">Multiplayer</td><td>Yes</td></tr>
+                    <tr><td class="label">Size</td><td>3 GB</td></tr>
+                </table>
+            </div>
+            <div class="card-compare">
+                <img src="images/Free Fire.jpeg">
+                <h2>Free Fire</h2>
+                <table>
+                    <tr><td class="label">Genre</td><td>Action RPG</td></tr>
+                    <tr><td class="label">Price</td><td>FREE</td></tr>
+                    <tr><td class="label">Rating</td><td>4.7 / 5</td></tr>
+                    <tr><td class="label">Platform</td><td>Mobile</td></tr>
+                    <tr><td class="label">Developer</td><td>111dots Studio</td></tr>
+                    <tr><td class="label">Year</td><td>2018</td></tr>
+                    <tr><td class="label">Multiplayer</td><td>Yes</td></tr>
+                    <tr><td class="label">Size</td><td>1.5 GB</td></tr>
+                </table>
+            </div>
+            <div class="card-compare">
+                <img src="images/Pes.jpeg">
+                <h2>eFootball</h2>
+                <table>
+                    <tr><td class="label">Genre</td><td>Football</td></tr>
+                    <tr><td class="label">Price</td><td>FREE</td></tr>
+                    <tr><td class="label">Rating</td><td>4.8 / 5</td></tr>
+                    <tr><td class="label">Platform</td><td>PS5 / Xbox / PC / Mobile</td></tr>
+                    <tr><td class="label">Developer</td><td>Konami</td></tr>
+                    <tr><td class="label">Year</td><td>2026</td></tr>
+                    <tr><td class="label">Multiplayer</td><td>Yes</td></tr>
+                    <tr><td class="label">Size</td><td>10 GB</td></tr>
+                </table>
+            </div>
+            <div class="card-compare">
+                <img src="images/Fifa.jpeg">
+                <h2>FIFA</h2>
+                <table>
+                    <tr><td class="label">Genre</td><td>Football</td></tr>
+                    <tr><td class="label">Price</td><td>FREE</td></tr>
+                    <tr><td class="label">Rating</td><td>4.9 / 5</td></tr>
+                    <tr><td class="label">Platform</td><td>PS5 / Xbox / PC / Mobile</td></tr>
+                    <tr><td class="label">Developer</td><td>EA Sports</td></tr>
+                    <tr><td class="label">Year</td><td>2026</td></tr>
+                    <tr><td class="label">Multiplayer</td><td>Yes</td></tr>
+                    <tr><td class="label">Size</td><td>50 GB</td></tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="name-group">
+            <h3>Team-group</h3>
+            <div class="social-icons">
+                <div class="icon-circle"><i class="fab fa-facebook-f"></i></div>
+                <div class="icon-circle"><i class="fab fa-twitter"></i></div>
+                <div class="icon-circle"><i class="fab fa-instagram"></i></div>
+                <div class="icon-circle"><i class="fab fa-linkedin-in"></i></div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
